@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.birowo.client.platform.render.CameraSpaceTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-09T15:26:24.706Z" hostname="codespaces-064570" time="0.029">
+  <properties/>
+  <testcase name="keepsTheDistanceOfAThingThatIsTurned()" classname="com.birowo.client.platform.render.CameraSpaceTest" time="0.005"/>
+  <testcase name="keepsTheHeightOfAThingThatIsTurned()" classname="com.birowo.client.platform.render.CameraSpaceTest" time="0.006"/>
+  <testcase name="turnsAThingThatIsBehindAllTheWayRound()" classname="com.birowo.client.platform.render.CameraSpaceTest" time="0.0"/>
+  <testcase name="leavesAThingThatIsInFrontAlone()" classname="com.birowo.client.platform.render.CameraSpaceTest" time="0.002"/>
+  <testcase name="leavesAThingThatIsAtTheSideAlone()" classname="com.birowo.client.platform.render.CameraSpaceTest" time="0.0"/>
+  <testcase name="turnsAThingThatIsBehindLessTheFurtherToTheSideItIs()" classname="com.birowo.client.platform.render.CameraSpaceTest" time="0.004"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

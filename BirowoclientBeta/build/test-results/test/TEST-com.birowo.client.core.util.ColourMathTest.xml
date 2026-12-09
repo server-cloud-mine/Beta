@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.birowo.client.core.util.ColourMathTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-09T15:26:24.121Z" hostname="codespaces-064570" time="0.008">
+  <properties/>
+  <testcase name="readsAPlainColourBackAsAColourOfTheWheel()" classname="com.birowo.client.core.util.ColourMathTest" time="0.0"/>
+  <testcase name="readsAGreyBackAsAColourWithoutAHue()" classname="com.birowo.client.core.util.ColourMathTest" time="0.001"/>
+  <testcase name="readsAColourWrittenAsSixDigits()" classname="com.birowo.client.core.util.ColourMathTest" time="0.001"/>
+  <testcase name="survivesTheRoundTrip()" classname="com.birowo.client.core.util.ColourMathTest" time="0.001"/>
+  <testcase name="refusesTextThatIsNotAColour()" classname="com.birowo.client.core.util.ColourMathTest" time="0.001"/>
+  <testcase name="turnsTheColoursOfTheWheelIntoGreyWhenTheyAreNotSaturated()" classname="com.birowo.client.core.util.ColourMathTest" time="0.0"/>
+  <testcase name="writesAColourAsSixDigits()" classname="com.birowo.client.core.util.ColourMathTest" time="0.0"/>
+  <testcase name="turnsTheColoursOfTheWheelIntoPlainColours()" classname="com.birowo.client.core.util.ColourMathTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

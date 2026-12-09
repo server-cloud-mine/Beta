@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.birowo.client.core.util.ScanReachTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-09T15:26:24.174Z" hostname="codespaces-064570" time="0.022">
+  <properties/>
+  <testcase name="alwaysLooksThroughTheChunkThePlayerIsIn()" classname="com.birowo.client.core.util.ScanReachTest" time="0.003"/>
+  <testcase name="looksThroughOneChunkForEverySixteenBlocks()" classname="com.birowo.client.core.util.ScanReachTest" time="0.006"/>
+  <testcase name="neverLooksFurtherThanTheGameShows()" classname="com.birowo.client.core.util.ScanReachTest" time="0.0"/>
+  <testcase name="roundsAPartOfAChunkUp()" classname="com.birowo.client.core.util.ScanReachTest" time="0.009"/>
+  <testcase name="neverLooksFurtherThanTheGreatestRadius()" classname="com.birowo.client.core.util.ScanReachTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

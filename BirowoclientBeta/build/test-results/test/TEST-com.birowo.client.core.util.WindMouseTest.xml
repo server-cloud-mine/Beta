@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.birowo.client.core.util.WindMouseTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-09T15:26:24.361Z" hostname="codespaces-064570" time="0.025">
+  <properties/>
+  <testcase name="visibleAimUsesEchoHalfSpeedMultiplier()" classname="com.birowo.client.core.util.WindMouseTest" time="0.0"/>
+  <testcase name="comesToRestOnTheTarget()" classname="com.birowo.client.core.util.WindMouseTest" time="0.003"/>
+  <testcase name="forgetsItsMovementWhenItIsReset()" classname="com.birowo.client.core.util.WindMouseTest" time="0.002"/>
+  <testcase name="movesTowardsTheTarget()" classname="com.birowo.client.core.util.WindMouseTest" time="0.0"/>
+  <testcase name="neverMovesFurtherThanTheSpeedAllows()" classname="com.birowo.client.core.util.WindMouseTest" time="0.015"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

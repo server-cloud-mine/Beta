@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.birowo.client.core.util.ClustersTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-09T15:26:24.113Z" hostname="codespaces-064570" time="0.006">
+  <properties/>
+  <testcase name="keepsBlocksOfAnotherKindApart()" classname="com.birowo.client.core.util.ClustersTest" time="0.002"/>
+  <testcase name="putsBlocksThatTouchIntoOneGroup()" classname="com.birowo.client.core.util.ClustersTest" time="0.001"/>
+  <testcase name="keepsBlocksThatDoNotTouchApart()" classname="com.birowo.client.core.util.ClustersTest" time="0.001"/>
+  <testcase name="keepsBlocksApartWhenOnlyOneOfThemIsTouched()" classname="com.birowo.client.core.util.ClustersTest" time="0.001"/>
+  <testcase name="findsEveryGroupOfAWholeVein()" classname="com.birowo.client.core.util.ClustersTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

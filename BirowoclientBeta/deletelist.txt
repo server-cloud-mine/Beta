@@ -1,0 +1,16 @@
+Removed features:
+- AimAssist
+- AutoCrystal
+- ShieldBreaker
+- TriggerBot
+- WTap
+- NameHider
+- PlayerActivityDebug
+- AmethystChunkFinder
+- AmethystBypass
+- Chunkfinder
+- Criticals
+- Totem Animation
+
+Removed subfeature:
+- ItemModel glow effect

@@ -1,0 +1,12 @@
+add this feature features:
+- AimAssist
+- AutoCrystal
+- ShieldBreaker
+- TriggerBot
+- WTap
+- Chunkfinder
+-suschunkfinder
+- Criticals
+-autoinv totem
+
+

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.birowo.client.core.util.VeinsTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-09T15:26:24.348Z" hostname="codespaces-064570" time="0.012">
+  <properties/>
+  <testcase name="keepsBlocksOfAnotherKindApart()" classname="com.birowo.client.core.util.VeinsTest" time="0.008"/>
+  <testcase name="leavesBlocksThatDoNotTouchAlone()" classname="com.birowo.client.core.util.VeinsTest" time="0.001"/>
+  <testcase name="joinsAWholeLineOfBlocks()" classname="com.birowo.client.core.util.VeinsTest" time="0.001"/>
+  <testcase name="putsTheMiddleOfAVeinBetweenItsBlocks()" classname="com.birowo.client.core.util.VeinsTest" time="0.0"/>
+  <testcase name="joinsTwoBlocksThatTouch()" classname="com.birowo.client.core.util.VeinsTest" time="0.0"/>
+  <testcase name="joinsBlocksThatTouchAcrossAChunkBorder()" classname="com.birowo.client.core.util.VeinsTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

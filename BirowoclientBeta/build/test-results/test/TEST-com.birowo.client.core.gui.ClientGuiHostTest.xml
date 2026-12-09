@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.birowo.client.core.gui.ClientGuiHostTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-09T15:26:23.866Z" hostname="codespaces-064570" time="0.04">
+  <properties/>
+  <testcase name="closingTheGuiPersistsVisibleCategoriesAndPanelPositions()" classname="com.birowo.client.core.gui.ClientGuiHostTest" time="0.04"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

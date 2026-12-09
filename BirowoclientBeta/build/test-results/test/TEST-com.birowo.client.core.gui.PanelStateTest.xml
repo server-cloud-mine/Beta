@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.birowo.client.core.gui.PanelStateTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-12-09T15:26:23.989Z" hostname="codespaces-064570" time="0.034">
+  <properties/>
+  <testcase name="aPanelIsCollapsedAndExpandedAgain()" classname="com.birowo.client.core.gui.PanelStateTest" time="0.003"/>
+  <testcase name="aDefaultLayoutPositionDoesNotMakeAPanelUserPlaced()" classname="com.birowo.client.core.gui.PanelStateTest" time="0.001"/>
+  <testcase name="aPanelThatIsSettledIsAtItsRestingPlace()" classname="com.birowo.client.core.gui.PanelStateTest" time="0.001"/>
+  <testcase name="aPanelThatWasMovedEasesTowardsItsNewPlace()" classname="com.birowo.client.core.gui.PanelStateTest" time="0.001"/>
+  <testcase name="aPanelThatIsSnappedIsThereAtOnce()" classname="com.birowo.client.core.gui.PanelStateTest" time="0.001"/>
+  <testcase name="aPanelThatIsPickedUpWhileItMovesDoesNotJump()" classname="com.birowo.client.core.gui.PanelStateTest" time="0.001"/>
+  <testcase name="aPanelThatIsScrolledNeverScrollsBackwards()" classname="com.birowo.client.core.gui.PanelStateTest" time="0.003"/>
+  <testcase name="aClearedPanelReturnsToTheDefaultLayout()" classname="com.birowo.client.core.gui.PanelStateTest" time="0.002"/>
+  <testcase name="aDefaultLayoutReflowsPanelsSmoothly()" classname="com.birowo.client.core.gui.PanelStateTest" time="0.0"/>
+  <testcase name="aPanelArrivesAtItsNewPlaceAfterAWhile()" classname="com.birowo.client.core.gui.PanelStateTest" time="0.001"/>
+  <testcase name="aDefaultLayoutDoesNotOverwriteAUserPlacedPanel()" classname="com.birowo.client.core.gui.PanelStateTest" time="0.004"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

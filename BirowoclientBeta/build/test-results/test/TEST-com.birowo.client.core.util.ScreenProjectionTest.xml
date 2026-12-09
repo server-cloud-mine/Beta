@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.birowo.client.core.util.ScreenProjectionTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-12-09T15:26:24.208Z" hostname="codespaces-064570" time="0.067">
+  <properties/>
+  <testcase name="measuresHowFarAPointIsInFrontOfTheCamera()" classname="com.birowo.client.core.util.ScreenProjectionTest" time="0.004"/>
+  <testcase name="saysWhichWayAPointToTheSideLies()" classname="com.birowo.client.core.util.ScreenProjectionTest" time="0.001"/>
+  <testcase name="countsTheHeightFromTheTopOfTheScreen()" classname="com.birowo.client.core.util.ScreenProjectionTest" time="0.013"/>
+  <testcase name="saysWhichWayAPointThatIsBehindTheCameraLies()" classname="com.birowo.client.core.util.ScreenProjectionTest" time="0.013"/>
+  <testcase name="putsTheRightOfTheScreenToTheRight()" classname="com.birowo.client.core.util.ScreenProjectionTest" time="0.0"/>
+  <testcase name="saysWhichWayAPointAboveLies()" classname="com.birowo.client.core.util.ScreenProjectionTest" time="0.008"/>
+  <testcase name="followsTheCameraWhenItTurns()" classname="com.birowo.client.core.util.ScreenProjectionTest" time="0.0"/>
+  <testcase name="followsTheCameraWhenItLooksUpOrDown()" classname="com.birowo.client.core.util.ScreenProjectionTest" time="0.001"/>
+  <testcase name="putsTheMiddleOfTheScreenInTheMiddleOfTheScreen()" classname="com.birowo.client.core.util.ScreenProjectionTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.birowo.client.core.config.ConfigValueTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-12-09T15:26:23.643Z" hostname="codespaces-064570" time="0.035">
+  <properties/>
+  <testcase name="a hidden setting stays configurable but is omitted from the settings panel" classname="com.birowo.client.core.config.ConfigValueTest" time="0.002"/>
+  <testcase name="a dropdown can select one of its own enum choices" classname="com.birowo.client.core.config.ConfigValueTest" time="0.003"/>
+  <testcase name="a colour setting can be selected from the palette" classname="com.birowo.client.core.config.ConfigValueTest" time="0.003"/>
+  <testcase name="a setting without a range is not moved with a slider" classname="com.birowo.client.core.config.ConfigValueTest" time="0.003"/>
+  <testcase name="a setting can be shown only while its controlling setting is enabled" classname="com.birowo.client.core.config.ConfigValueTest" time="0.0"/>
+  <testcase name="a setting never leaves its range" classname="com.birowo.client.core.config.ConfigValueTest" time="0.0"/>
+  <testcase name="a setting of a fraction moves in steps of a tenth" classname="com.birowo.client.core.config.ConfigValueTest" time="0.0"/>
+  <testcase name="a setting with a range is moved with a slider" classname="com.birowo.client.core.config.ConfigValueTest" time="0.0"/>
+  <testcase name="a setting of a fraction with a range moves in steps of its own step" classname="com.birowo.client.core.config.ConfigValueTest" time="0.0"/>
+  <testcase name="a setting with a step moves in steps of that step" classname="com.birowo.client.core.config.ConfigValueTest" time="0.0"/>
+  <testcase name="a text setting can be edited without changing other setting types" classname="com.birowo.client.core.config.ConfigValueTest" time="0.007"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

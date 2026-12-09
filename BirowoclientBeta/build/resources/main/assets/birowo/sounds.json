@@ -1,0 +1,26 @@
+{
+  "intro": {
+    "sounds": [
+      {
+        "name": "intro",
+        "stream": false
+      }
+    ]
+  },
+  "toggle": {
+    "sounds": [
+      {
+        "name": "birowo:clickgui/toggle",
+        "stream": false
+      }
+    ]
+  },
+  "module_hover": {
+    "sounds": [
+      {
+        "name": "birowo:clickgui/keypress",
+        "stream": false
+      }
+    ]
+  }
+}

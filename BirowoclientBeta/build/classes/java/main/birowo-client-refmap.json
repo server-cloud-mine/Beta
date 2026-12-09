@@ -1,0 +1,208 @@
+{
+  "mappings": {
+    "com/birowo/client/platform/mixin/AutoInventoryTotemInputMixin": {
+      "tick": "Lnet/minecraft/class_743;method_3129()V"
+    },
+    "com/birowo/client/platform/mixin/AutoInventoryTotemNetworkMixin": {
+      "onInventory": "Lnet/minecraft/class_634;method_11153(Lnet/minecraft/class_2649;)V",
+      "onScreenHandlerSlotUpdate": "Lnet/minecraft/class_634;method_11109(Lnet/minecraft/class_2653;)V",
+      "onSetPlayerInventory": "Lnet/minecraft/class_634;method_61188(Lnet/minecraft/class_9835;)V"
+    },
+    "com/birowo/client/platform/mixin/CameraMixin": {
+      "update": "Lnet/minecraft/class_4184;method_19321(Lnet/minecraft/class_1937;Lnet/minecraft/class_1297;ZZF)V"
+    },
+    "com/birowo/client/platform/mixin/ChunkFinderV2BlockChangeMixin": {
+      "setBlockState": "Lnet/minecraft/class_638;method_30092(Lnet/minecraft/class_2338;Lnet/minecraft/class_2680;II)Z"
+    },
+    "com/birowo/client/platform/mixin/ClientConnectionMixin": {
+      "handlePacket": "Lnet/minecraft/class_2535;method_10759(Lnet/minecraft/class_2596;Lnet/minecraft/class_2547;)V"
+    },
+    "com/birowo/client/platform/mixin/ClientPlayNetworkHandlerMixin": {
+      "onBundle": "Lnet/minecraft/class_634;method_48294(Lnet/minecraft/class_8042;)V",
+      "onChunkData": "Lnet/minecraft/class_634;method_11128(Lnet/minecraft/class_2672;)V",
+      "onEntitiesDestroy": "Lnet/minecraft/class_634;method_11095(Lnet/minecraft/class_2716;)V",
+      "onEntity": "Lnet/minecraft/class_634;method_11155(Lnet/minecraft/class_2684;)V",
+      "onEntityPosition": "Lnet/minecraft/class_634;method_11086(Lnet/minecraft/class_2777;)V",
+      "onEntityPositionSync": "Lnet/minecraft/class_634;method_64553(Lnet/minecraft/class_10264;)V",
+      "onEntitySpawn": "Lnet/minecraft/class_634;method_11112(Lnet/minecraft/class_2604;)V",
+      "onEntityVelocityUpdate": "Lnet/minecraft/class_634;method_11132(Lnet/minecraft/class_2743;)V",
+      "onGameStateChange": "Lnet/minecraft/class_634;method_11085(Lnet/minecraft/class_2668;)V",
+      "onLightUpdate": "Lnet/minecraft/class_634;method_11143(Lnet/minecraft/class_2676;)V",
+      "onPlayerList": "Lnet/minecraft/class_634;method_11113(Lnet/minecraft/class_2703;)V",
+      "onPlayerPositionLook": "Lnet/minecraft/class_634;method_11157(Lnet/minecraft/class_2708;)V",
+      "onPlayerRemove": "Lnet/minecraft/class_634;method_45725(Lnet/minecraft/class_7828;)V",
+      "onPlayerRespawn": "Lnet/minecraft/class_634;method_11117(Lnet/minecraft/class_2724;)V",
+      "onSignEditorOpen": "Lnet/minecraft/class_634;method_11108(Lnet/minecraft/class_2693;)V",
+      "onUnloadChunk": "Lnet/minecraft/class_634;method_11107(Lnet/minecraft/class_2666;)V"
+    },
+    "com/birowo/client/platform/mixin/ClientPlayerEntityMixin": {
+      "Lnet/minecraft/client/network/ClientPlayerEntity;getPitch()F": "Lnet/minecraft/class_746;method_36455()F",
+      "Lnet/minecraft/client/network/ClientPlayerEntity;getYaw()F": "Lnet/minecraft/class_746;method_36454()F",
+      "sendMovementPackets": "Lnet/minecraft/class_746;method_3136()V"
+    },
+    "com/birowo/client/platform/mixin/ClientPlayerInteractionManagerMixin": {
+      "attackEntity": "Lnet/minecraft/class_636;method_2918(Lnet/minecraft/class_1657;Lnet/minecraft/class_1297;)V",
+      "interactBlock": "Lnet/minecraft/class_636;method_2896(Lnet/minecraft/class_746;Lnet/minecraft/class_1268;Lnet/minecraft/class_3965;)Lnet/minecraft/class_1269;"
+    },
+    "com/birowo/client/platform/mixin/ClientWorldMixin": {
+      "setBlockState": "Lnet/minecraft/class_638;method_30092(Lnet/minecraft/class_2338;Lnet/minecraft/class_2680;II)Z"
+    },
+    "com/birowo/client/platform/mixin/CombatFeatureAttackMixin": {
+      "attackEntity": "Lnet/minecraft/class_636;method_2918(Lnet/minecraft/class_1657;Lnet/minecraft/class_1297;)V"
+    },
+    "com/birowo/client/platform/mixin/CombatPacketSendMixin": {
+      "send(Lnet/minecraft/network/packet/Packet;)V": "Lnet/minecraft/class_2535;method_10743(Lnet/minecraft/class_2596;)V"
+    },
+    "com/birowo/client/platform/mixin/EntityMixin": {
+      "changeLookDirection": "Lnet/minecraft/class_1297;method_5872(DD)V",
+      "getBoundingBox": "Lnet/minecraft/class_1297;method_5829()Lnet/minecraft/class_238;",
+      "getRotationVec(F)Lnet/minecraft/util/math/Vec3d;": "Lnet/minecraft/class_1297;method_5828(F)Lnet/minecraft/class_243;"
+    },
+    "com/birowo/client/platform/mixin/FastExpMixin": {
+      "doItemUse": "Lnet/minecraft/class_310;method_1583()V"
+    },
+    "com/birowo/client/platform/mixin/FogRendererMixin": {
+      "getFogColor": "Lnet/minecraft/class_758;method_62185(Lnet/minecraft/class_4184;FLnet/minecraft/class_638;IF)Lorg/joml/Vector4f;"
+    },
+    "com/birowo/client/platform/mixin/HeldItemRendererMixin": {
+      "Lnet/minecraft/client/render/item/HeldItemRenderer;renderItem(Lnet/minecraft/entity/LivingEntity;Lnet/minecraft/item/ItemStack;Lnet/minecraft/item/ItemDisplayContext;Lnet/minecraft/client/util/math/MatrixStack;Lnet/minecraft/client/render/command/OrderedRenderCommandQueue;I)V": "Lnet/minecraft/class_759;method_3233(Lnet/minecraft/class_1309;Lnet/minecraft/class_1799;Lnet/minecraft/class_811;Lnet/minecraft/class_4587;Lnet/minecraft/class_11659;I)V",
+      "renderFirstPersonItem": "Lnet/minecraft/class_759;method_3228(Lnet/minecraft/class_742;FFLnet/minecraft/class_1268;FLnet/minecraft/class_1799;FLnet/minecraft/class_4587;Lnet/minecraft/class_11659;I)V"
+    },
+    "com/birowo/client/platform/mixin/InputAccessor": {
+      "movementVector": "field_55868{,1}:Lnet/minecraft/class_241;",
+      "playerInput": "field_54155{,1}:Lnet/minecraft/class_10185;"
+    },
+    "com/birowo/client/platform/mixin/KeyBindingAccessor": {
+      "boundKey": "field_1655{,1}:Lnet/minecraft/class_3675$class_306;"
+    },
+    "com/birowo/client/platform/mixin/KeyboardInputMixin": {
+      "tick": "Lnet/minecraft/class_743;method_3129()V"
+    },
+    "com/birowo/client/platform/mixin/LivingEntityMixin": {
+      "getHandSwingDuration": "Lnet/minecraft/class_1309;method_6028()I",
+      "swingHand(Lnet/minecraft/util/Hand;Z)V": "Lnet/minecraft/class_1309;method_23667(Lnet/minecraft/class_1268;Z)V"
+    },
+    "com/birowo/client/platform/mixin/MinecraftClientAccessor": {
+      "doAttack": "method_1536()Z"
+    },
+    "com/birowo/client/platform/mixin/MouseMixin": {
+      "onMouseScroll": "Lnet/minecraft/class_312;method_1598(JDD)V"
+    },
+    "com/birowo/client/platform/mixin/NameProtectDrawContextMixin": {
+      "drawText(Lnet/minecraft/client/font/TextRenderer;Lnet/minecraft/text/Text;IIIZ)V": "Lnet/minecraft/class_332;method_51439(Lnet/minecraft/class_327;Lnet/minecraft/class_2561;IIIZ)V"
+    },
+    "com/birowo/client/platform/mixin/NameProtectEntityRendererMixin": {
+      "updateRenderState": "Lnet/minecraft/class_897;method_62354(Lnet/minecraft/class_1297;Lnet/minecraft/class_10017;F)V"
+    },
+    "com/birowo/client/platform/mixin/NameProtectTextRendererMixin": {
+      "getWidth(Lnet/minecraft/text/StringVisitable;)I": "Lnet/minecraft/class_327;method_27525(Lnet/minecraft/class_5348;)I"
+    },
+    "com/birowo/client/platform/mixin/PlayerInteractEntityPacketAccessor": {
+      "entityId": "field_12870{,1}:I"
+    }
+  },
+  "data": {
+    "named:intermediary": {
+      "com/birowo/client/platform/mixin/AutoInventoryTotemInputMixin": {
+        "tick": "Lnet/minecraft/class_743;method_3129()V"
+      },
+      "com/birowo/client/platform/mixin/AutoInventoryTotemNetworkMixin": {
+        "onInventory": "Lnet/minecraft/class_634;method_11153(Lnet/minecraft/class_2649;)V",
+        "onScreenHandlerSlotUpdate": "Lnet/minecraft/class_634;method_11109(Lnet/minecraft/class_2653;)V",
+        "onSetPlayerInventory": "Lnet/minecraft/class_634;method_61188(Lnet/minecraft/class_9835;)V"
+      },
+      "com/birowo/client/platform/mixin/CameraMixin": {
+        "update": "Lnet/minecraft/class_4184;method_19321(Lnet/minecraft/class_1937;Lnet/minecraft/class_1297;ZZF)V"
+      },
+      "com/birowo/client/platform/mixin/ChunkFinderV2BlockChangeMixin": {
+        "setBlockState": "Lnet/minecraft/class_638;method_30092(Lnet/minecraft/class_2338;Lnet/minecraft/class_2680;II)Z"
+      },
+      "com/birowo/client/platform/mixin/ClientConnectionMixin": {
+        "handlePacket": "Lnet/minecraft/class_2535;method_10759(Lnet/minecraft/class_2596;Lnet/minecraft/class_2547;)V"
+      },
+      "com/birowo/client/platform/mixin/ClientPlayNetworkHandlerMixin": {
+        "onBundle": "Lnet/minecraft/class_634;method_48294(Lnet/minecraft/class_8042;)V",
+        "onChunkData": "Lnet/minecraft/class_634;method_11128(Lnet/minecraft/class_2672;)V",
+        "onEntitiesDestroy": "Lnet/minecraft/class_634;method_11095(Lnet/minecraft/class_2716;)V",
+        "onEntity": "Lnet/minecraft/class_634;method_11155(Lnet/minecraft/class_2684;)V",
+        "onEntityPosition": "Lnet/minecraft/class_634;method_11086(Lnet/minecraft/class_2777;)V",
+        "onEntityPositionSync": "Lnet/minecraft/class_634;method_64553(Lnet/minecraft/class_10264;)V",
+        "onEntitySpawn": "Lnet/minecraft/class_634;method_11112(Lnet/minecraft/class_2604;)V",
+        "onEntityVelocityUpdate": "Lnet/minecraft/class_634;method_11132(Lnet/minecraft/class_2743;)V",
+        "onGameStateChange": "Lnet/minecraft/class_634;method_11085(Lnet/minecraft/class_2668;)V",
+        "onLightUpdate": "Lnet/minecraft/class_634;method_11143(Lnet/minecraft/class_2676;)V",
+        "onPlayerList": "Lnet/minecraft/class_634;method_11113(Lnet/minecraft/class_2703;)V",
+        "onPlayerPositionLook": "Lnet/minecraft/class_634;method_11157(Lnet/minecraft/class_2708;)V",
+        "onPlayerRemove": "Lnet/minecraft/class_634;method_45725(Lnet/minecraft/class_7828;)V",
+        "onPlayerRespawn": "Lnet/minecraft/class_634;method_11117(Lnet/minecraft/class_2724;)V",
+        "onSignEditorOpen": "Lnet/minecraft/class_634;method_11108(Lnet/minecraft/class_2693;)V",
+        "onUnloadChunk": "Lnet/minecraft/class_634;method_11107(Lnet/minecraft/class_2666;)V"
+      },
+      "com/birowo/client/platform/mixin/ClientPlayerEntityMixin": {
+        "Lnet/minecraft/client/network/ClientPlayerEntity;getPitch()F": "Lnet/minecraft/class_746;method_36455()F",
+        "Lnet/minecraft/client/network/ClientPlayerEntity;getYaw()F": "Lnet/minecraft/class_746;method_36454()F",
+        "sendMovementPackets": "Lnet/minecraft/class_746;method_3136()V"
+      },
+      "com/birowo/client/platform/mixin/ClientPlayerInteractionManagerMixin": {
+        "attackEntity": "Lnet/minecraft/class_636;method_2918(Lnet/minecraft/class_1657;Lnet/minecraft/class_1297;)V",
+        "interactBlock": "Lnet/minecraft/class_636;method_2896(Lnet/minecraft/class_746;Lnet/minecraft/class_1268;Lnet/minecraft/class_3965;)Lnet/minecraft/class_1269;"
+      },
+      "com/birowo/client/platform/mixin/ClientWorldMixin": {
+        "setBlockState": "Lnet/minecraft/class_638;method_30092(Lnet/minecraft/class_2338;Lnet/minecraft/class_2680;II)Z"
+      },
+      "com/birowo/client/platform/mixin/CombatFeatureAttackMixin": {
+        "attackEntity": "Lnet/minecraft/class_636;method_2918(Lnet/minecraft/class_1657;Lnet/minecraft/class_1297;)V"
+      },
+      "com/birowo/client/platform/mixin/CombatPacketSendMixin": {
+        "send(Lnet/minecraft/network/packet/Packet;)V": "Lnet/minecraft/class_2535;method_10743(Lnet/minecraft/class_2596;)V"
+      },
+      "com/birowo/client/platform/mixin/EntityMixin": {
+        "changeLookDirection": "Lnet/minecraft/class_1297;method_5872(DD)V",
+        "getBoundingBox": "Lnet/minecraft/class_1297;method_5829()Lnet/minecraft/class_238;",
+        "getRotationVec(F)Lnet/minecraft/util/math/Vec3d;": "Lnet/minecraft/class_1297;method_5828(F)Lnet/minecraft/class_243;"
+      },
+      "com/birowo/client/platform/mixin/FastExpMixin": {
+        "doItemUse": "Lnet/minecraft/class_310;method_1583()V"
+      },
+      "com/birowo/client/platform/mixin/FogRendererMixin": {
+        "getFogColor": "Lnet/minecraft/class_758;method_62185(Lnet/minecraft/class_4184;FLnet/minecraft/class_638;IF)Lorg/joml/Vector4f;"
+      },
+      "com/birowo/client/platform/mixin/HeldItemRendererMixin": {
+        "Lnet/minecraft/client/render/item/HeldItemRenderer;renderItem(Lnet/minecraft/entity/LivingEntity;Lnet/minecraft/item/ItemStack;Lnet/minecraft/item/ItemDisplayContext;Lnet/minecraft/client/util/math/MatrixStack;Lnet/minecraft/client/render/command/OrderedRenderCommandQueue;I)V": "Lnet/minecraft/class_759;method_3233(Lnet/minecraft/class_1309;Lnet/minecraft/class_1799;Lnet/minecraft/class_811;Lnet/minecraft/class_4587;Lnet/minecraft/class_11659;I)V",
+        "renderFirstPersonItem": "Lnet/minecraft/class_759;method_3228(Lnet/minecraft/class_742;FFLnet/minecraft/class_1268;FLnet/minecraft/class_1799;FLnet/minecraft/class_4587;Lnet/minecraft/class_11659;I)V"
+      },
+      "com/birowo/client/platform/mixin/InputAccessor": {
+        "movementVector": "field_55868{,1}:Lnet/minecraft/class_241;",
+        "playerInput": "field_54155{,1}:Lnet/minecraft/class_10185;"
+      },
+      "com/birowo/client/platform/mixin/KeyBindingAccessor": {
+        "boundKey": "field_1655{,1}:Lnet/minecraft/class_3675$class_306;"
+      },
+      "com/birowo/client/platform/mixin/KeyboardInputMixin": {
+        "tick": "Lnet/minecraft/class_743;method_3129()V"
+      },
+      "com/birowo/client/platform/mixin/LivingEntityMixin": {
+        "getHandSwingDuration": "Lnet/minecraft/class_1309;method_6028()I",
+        "swingHand(Lnet/minecraft/util/Hand;Z)V": "Lnet/minecraft/class_1309;method_23667(Lnet/minecraft/class_1268;Z)V"
+      },
+      "com/birowo/client/platform/mixin/MinecraftClientAccessor": {
+        "doAttack": "method_1536()Z"
+      },
+      "com/birowo/client/platform/mixin/MouseMixin": {
+        "onMouseScroll": "Lnet/minecraft/class_312;method_1598(JDD)V"
+      },
+      "com/birowo/client/platform/mixin/NameProtectDrawContextMixin": {
+        "drawText(Lnet/minecraft/client/font/TextRenderer;Lnet/minecraft/text/Text;IIIZ)V": "Lnet/minecraft/class_332;method_51439(Lnet/minecraft/class_327;Lnet/minecraft/class_2561;IIIZ)V"
+      },
+      "com/birowo/client/platform/mixin/NameProtectEntityRendererMixin": {
+        "updateRenderState": "Lnet/minecraft/class_897;method_62354(Lnet/minecraft/class_1297;Lnet/minecraft/class_10017;F)V"
+      },
+      "com/birowo/client/platform/mixin/NameProtectTextRendererMixin": {
+        "getWidth(Lnet/minecraft/text/StringVisitable;)I": "Lnet/minecraft/class_327;method_27525(Lnet/minecraft/class_5348;)I"
+      },
+      "com/birowo/client/platform/mixin/PlayerInteractEntityPacketAccessor": {
+        "entityId": "field_12870{,1}:I"
+      }
+    }
+  }
+}

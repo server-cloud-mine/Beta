@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.birowo.client.core.util.PlayerColoursTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-09T15:26:24.144Z" hostname="codespaces-064570" time="0.023">
+  <properties/>
+  <testcase name="showsANearPlayerInRedAndAFarOneInGreen()" classname="com.birowo.client.core.util.PlayerColoursTest" time="0.001"/>
+  <testcase name="showsAPlayerThatIsHalfwayInYellow()" classname="com.birowo.client.core.util.PlayerColoursTest" time="0.0"/>
+  <testcase name="keepsTheColourOfAPlayerWithoutHealth()" classname="com.birowo.client.core.util.PlayerColoursTest" time="0.002"/>
+  <testcase name="showsAPlayerThatIsOutOfReachInGreen()" classname="com.birowo.client.core.util.PlayerColoursTest" time="0.0"/>
+  <testcase name="showsAPlayerThatIsNearlyDeadInRed()" classname="com.birowo.client.core.util.PlayerColoursTest" time="0.001"/>
+  <testcase name="showsAPlayerThatIsUntouchedInGreen()" classname="com.birowo.client.core.util.PlayerColoursTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
